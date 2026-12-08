@@ -1,19 +1,3 @@
-
-/*
-  PROJECT TITLE:
-  SMART LPG GAS LEAKAGE DETECTION
-  AND AUTOMATIC CONTROL SYSTEM
-
-  CONTROLLER : Arduino UNO
-  SENSOR     : MQ-6
-  DISPLAY    : 16x2 LCD
-  BLUETOOTH  : HC-05
-  OUTPUTS    : Buzzer and Servo Motor
-
-  Exhaust fan output is intentionally disabled
-  for LPG safety.
-*/
-
 #include <LiquidCrystal.h>
 #include <SoftwareSerial.h>
 #include <Servo.h>
